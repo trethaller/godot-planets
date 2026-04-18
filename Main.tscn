@@ -36,3 +36,4 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 100)
 
 [node name="Arrakis" parent="." unique_id=1588027353 instance=ExtResource("3_fos0i")]
 transform = Transform3D(-0.9113673, 0, -0.41159397, 0, 1, 0, 0.41159397, 0, -0.9113673, 201.53345, 75.753624, -12.221277)
+rotation_speed = null

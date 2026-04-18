@@ -3,6 +3,7 @@ extends  Node3D
 class_name DesertPlanetGenerator
 
 @export var planet_radius: float = 50
+@export var rotation_speed: float = 0.1
 
 @export_category("Desert")
 @export var desert_mesh_resolution: int = 5
@@ -37,6 +38,9 @@ var _surface_tool: SurfaceTool
 
 func _ready():
 	generate()
+
+func _physics_process(delta: float) -> void:
+	self.rotate_y(rotation_speed * delta)
 
 func create_new_mesh(mesh_instance: MeshInstance3D, material: Material, mesh_resolution: int, radius: float):
 	var sphere_mesh: SphereMesh = SphereMesh.new()

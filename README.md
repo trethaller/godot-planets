@@ -1,25 +1,4 @@
 
-# Installation
+Arrakis Presentation Video : 
 
-## VSCode Extensions
-Install these VSCode extensions:
-- https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp
-- https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit
-- https://marketplace.visualstudio.com/items?itemName=geequlim.godot-tools
-
-## Install Godot
-Set the GODOT4 envvar to point to `Godot_v4.5.1-stable_mono_win64.exe`, for example use the command:
-
-```
-TODO
-```
-
-Make sure the path does not include quotes.
-
-Restart VSCode, and test in a terminal window like this:
-
-```
-echo %GODOT4%
-```
-
-
+[![Arrakis - Godot Planet Enjmin Workshop](https://img.youtube.com/vi/AWd4cRxDn3U/0.jpg)](https://www.youtube.com/watch?v=AWd4cRxDn3U)
